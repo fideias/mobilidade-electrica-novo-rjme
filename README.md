@@ -176,14 +176,72 @@ Se os carregadores atuais **não integram medição certificada MID**, será obr
 
 ## Consulta Pública CP 135 — Parecer ERSE
 
-O parecer do Conselho Consultivo da ERSE (Secção do Setor Elétrico) sobre a CP 135 consolidou as seguintes orientações:
+O **Parecer CC ELE EXT N.º 6/2025** do Conselho Consultivo da ERSE (Secção do Setor Elétrico), aprovado a **20 de novembro de 2025**, analisou a proposta de regulamentação do novo RJME (DL 93/2025). **Voto favorável** na globalidade e especialidade, com as seguintes orientações:
 
-- **43 contributos** recebidos de diversas entidades do setor
-- **Simplificação e redução de obrigações** — objetivo de facilitar a transição para o novo modelo
-- **Coexistência de modelos** durante o período transitório (Mobi.E antigo + novo regime liberalizado)
-- **Preservação de investimentos existentes** — regras do regime anterior mantidas até final de 2026
-- **Alinhamento com AFIR** — interoperabilidade europeia como princípio orientador
-- **Segundo contador dedicado** — possibilidade de contador dedicado à mobilidade elétrica em casa, empresas ou condomínios
+### Modelo de Funcionamento
+- **Duas modalidades de carregamento:** ad hoc (sem contrato) e com contrato (via OPC ou PSME)
+- **EADME** assegura recolha, agregação e envio de dados estáticos e dinâmicos ao Ponto de Acesso Nacional (PAN)
+- **Autoconsumo integrado:** energia de UPAC pode alimentar diretamente pontos de carregamento
+- **4 configurações de ligação** dos pontos de carregamento (exclusivas ME, não exclusivas com/sem ponto de medição interno)
+
+### Regime Transitório (até 31/12/2026)
+- EGME mantém gestão das transações na plataforma existente
+- Regras do RJME anterior aplicam-se às entidades abrangidas
+- ERSE fixa proveitos e tarifas reguladas para a EGME apenas durante a transição
+- **Risco identificado:** possível não recuperação integral dos custos da EGME — acerto de desvios 2025/2026 caberá ao Estado
+
+### PSME (Prestadores de Serviços ME)
+- RJME não define obrigações operacionais dos PSME — **vazio normativo**
+- ERSE equipara deveres dos PSME aos dos OPC para garantir previsibilidade
+- PSME devem publicar lista atualizada dos OPC com contrato válido
+
+### Pontos de Medição Internos (EMI 2)
+- Para instalações não exclusivas para ME, é possível criar **pontos de medição autónomos** (EMI 2)
+- Permite **livre escolha de comercializador** pelo OPC/DPC para o carregamento
+- **Propriedade do EMI 2:** OPC/DPC, mas gestão centralizada no operador de rede (ORD)
+- **Custo:** preço regulado aprovado anualmente pela ERSE (semelhante ao autoconsumo)
+- **Prazo de instalação:** 4 meses após pedido do OPC/DPC ao ORD
+- **Autorização obrigatória** do titular da instalação principal
+- EMI 2 deve cumprir requisitos metrológicos e técnicos (medição, interoperabilidade, comunicação)
+
+### Tarifas de Acesso às Redes (TAR)
+- **Potência contratada** faturada apenas ao nível do ponto de ligação à RESP (EMI 1)
+- **Energia ativa e potência em horas de ponta:** diferença entre EMI 1 e EMI 2 para instalação principal
+- EMI 2 não tem controlo de potência parametrizado — controlo mantém-se no EMI 1
+- Para pontos não integrados na EGME, TAR são as mesmas das restantes instalações de consumo
+
+### Falta de Pagamento em Pontos Internos
+- Aplica-se regime geral do RRC (redução de potência + interrupção)
+- Se interrupção remota/presencial impossível, pode interromper-se a instalação principal
+- Incumprimento na instalação principal (RESP) afeta automaticamente o ponto interno
+
+### Qualidade de Serviço
+- **QSC:** ERSE reserva regulamentação adicional para momento posterior, mas monitorizará
+- **Atendimento telefónico** deve ser mantido como indicador de qualidade
+- **Reclamações por app** devem ser contabilizadas e respondidas (não apenas livro de reclamações)
+- **QS Técnica:** indicadores calculados ao nível da ligação à RESP (sem duplicação de interrupções)
+
+### Transparência de Preços
+- Acompanhamento em **tempo real** do custo da sessão via app/website
+- CC alerta que nem todas as tecnologias atuais suportam esta exigência no carregamento ad hoc
+
+### Medição em Corrente Contínua
+- Regras anteriores do RME **dispensadas** — substituídas pela **Portaria n.º 97/2025/1** (12 março)
+- Normativo nacional baseado no trabalho do grupo multidisciplinar de 24 entidades
+- Proposta validada pela Comissão Europeia (regulamento controlo metrológico legal de equipamentos de carregamento VE)
+
+### Prestação de Serviços à Rede (V2G)
+- VE com carregamento bidirecional equiparados a sistemas de armazenamento
+- Participação generalizada no mercado de serviços de sistema
+- CC recomenda regulamentação para habilitação de unidades físicas agregadas
+- Para Regiões Autónomas: mecanismo de prestação de serviços à rede deve ser suficientemente atrativo
+
+### Autoconsumo — Modelo Aprovado
+- **Pontos de entrega dependentes** (modelo escolhido pela ERSE):
+  - Instalação principal é a única que acede a partilha de energia em autoconsumo coletivo
+  - Excedentes de injeção da ME prioritariamente alocados à instalação principal
+  - Saldos de injeção e consumo apurados por períodos de 15 minutos
+- Modelo de pontos independentes pode ser avaliado em **projetos-piloto** futuros
 
 > 📄 [Parecer CP 135 — ERSE (PDF)](https://www.erse.pt/media/b1dh11nu/parecer-cp-135-regulamenta%C3%A7%C3%A3o-mobilidade-el%C3%A9trica.pdf)
 
