@@ -161,44 +161,96 @@ Se os carregadores atuais **não integram medição certificada MID**, será obr
 | Data | Evento |
 |------|--------|
 | **14 agosto 2025** | Publicação do Decreto-Lei n.º 93/2025 (novo RJME) |
+| **Out-Nov 2025** | Consulta Pública CP 135 da ERSE (43 contributos recebidos) |
+| **22 dezembro 2025** | ERSE aprova nova regulamentação da mobilidade elétrica |
 | **6 janeiro 2026** | Publicação do Regulamento n.º 7/2026 da ERSE (RME) |
-| **Março 2026** | Portarias complementares (seguros, potências, licenças, taxas) |
+| **12 janeiro 2026** | Portaria n.º 16/2026/1 — Requisitos licença/comunicação prévia OPC |
+| **23 janeiro 2026** | Portaria n.º 31/2026/1 — Dados dos carregadores à EADME |
+| **19 março 2026** | Portaria n.º 118/2026/1 — Seguro obrigatório RC dos OPC |
+| **26 março 2026** | Portaria n.º 128/2026/1 — Potências mínimas e regras técnicas |
+| **27 março 2026** | Portaria n.º 130/2026/1 — Licenças utilização privativa |
 | **31 dezembro 2026** | Fim do período transitório |
 | **1 janeiro 2027** | Entrada em vigor plena de todas as obrigações |
 
 ---
 
-## Portarias Complementares (Março 2026)
+## Consulta Pública CP 135 — Parecer ERSE
 
-| Portaria | Âmbito |
-|----------|--------|
-| **Seguro obrigatório** | Valores e regras para seguros de responsabilidade civil dos OPC |
-| **Potências mínimas e regras técnicas** | Regras para instalação e funcionamento em edifícios e imóveis |
-| **Licenças para domínio público** | Concessão e duração de licenças para carregadores em espaço público |
-| **Taxas administrativas** | Valores para comunicação prévia, licenças e inspeções |
+O parecer do Conselho Consultivo da ERSE (Secção do Setor Elétrico) sobre a CP 135 consolidou as seguintes orientações:
+
+- **43 contributos** recebidos de diversas entidades do setor
+- **Simplificação e redução de obrigações** — objetivo de facilitar a transição para o novo modelo
+- **Coexistência de modelos** durante o período transitório (Mobi.E antigo + novo regime liberalizado)
+- **Preservação de investimentos existentes** — regras do regime anterior mantidas até final de 2026
+- **Alinhamento com AFIR** — interoperabilidade europeia como princípio orientador
+- **Segundo contador dedicado** — possibilidade de contador dedicado à mobilidade elétrica em casa, empresas ou condomínios
+
+> 📄 [Parecer CP 135 — ERSE (PDF)](https://www.erse.pt/media/b1dh11nu/parecer-cp-135-regulamenta%C3%A7%C3%A3o-mobilidade-el%C3%A9trica.pdf)
+
+---
+
+## Portarias Complementares (Janeiro–Março 2026)
+
+| Portaria | Data | Âmbito |
+|----------|------|--------|
+| **n.º 16/2026/1** | 12 Jan | Requisitos para licença ou comunicação prévia do OPC |
+| **n.º 31/2026/1** | 23 Jan | Normas de disponibilização e transmissão de dados à EADME |
+| **n.º 118/2026/1** | 19 Mar | Seguro obrigatório de responsabilidade civil — valores mínimos anuais |
+| **n.º 128/2026/1** | 26 Mar | Potências mínimas e regras técnicas para instalação e funcionamento |
+| **n.º 130/2026/1** | 27 Mar | Licenças de utilização privativa de infraestrutura de carregamento |
+
+---
+
+## Metas AFIR (Regulamento UE 2023/1804)
+
+| Meta | Requisito |
+|------|-----------|
+| **RTE-T (2025+)** | Potência mínima 400 kW + pelo menos 1 ponto de 150 kW a cada 60 km |
+| **Cobertura territorial** | Progressivamente em toda a rede transeuropeia |
+| **Interoperabilidade** | Obrigatória entre diferentes redes e países |
+| **Veículos pesados** | Abrangidos com infraestrutura dedicada |
+| **Embarcações** | Incluídas no âmbito da mobilidade elétrica |
 
 ---
 
 ## Fontes Oficiais
 
-### Legislação
+### Legislação Principal
 - 📄 [Decreto-Lei n.º 93/2025 — Diário da República](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-2025)
 - 📄 [Regulamento n.º 7/2026 da ERSE — Diário da República](https://diariodarepublica.pt/dr/detalhe/regulamento/7-2026-994000576)
+- 📄 [Parecer CP 135 — Regulamentação Mobilidade Elétrica (ERSE)](https://www.erse.pt/media/b1dh11nu/parecer-cp-135-regulamenta%C3%A7%C3%A3o-mobilidade-el%C3%A9trica.pdf)
 - 🇪🇺 [Regulamento (UE) 2023/1804 — AFIR](https://eur-lex.europa.eu/eli/reg/2023/1804/oj)
+
+### Portarias 2026
+- 📄 Portaria n.º 16/2026/1 (12 Jan) — Licença/comunicação prévia OPC
+- 📄 Portaria n.º 31/2026/1 (23 Jan) — Dados à EADME
+- 📄 Portaria n.º 118/2026/1 (19 Mar) — Seguro RC obrigatório
+- 📄 Portaria n.º 128/2026/1 (26 Mar) — Potências mínimas e regras técnicas
+- 📄 Portaria n.º 130/2026/1 (27 Mar) — Licenças utilização privativa
 
 ### Reguladores e Operadores
 - 🌐 [ERSE — Entidade Reguladora dos Serviços Energéticos](https://www.erse.pt)
 - 🌐 [E-REDES — Equipamentos de Contagem](https://www.e-redes.pt/pt-pt/equipamentos-de-contagem-0)
 - 🌐 [DGEG — FAQ Mobilidade Elétrica](https://www.dgeg.gov.pt/pt/areas-setoriais/energia/energia-eletrica/mobilidade-eletrica/perguntas-frequentes-faq-s/)
+- 🌐 [DGEG — Legislação Aplicável e Despachos](https://www.dgeg.gov.pt/pt/areas-setoriais/energia/energia-eletrica/mobilidade-eletrica/legislacao-aplicavel-e-despachos-dgeg/)
 - 🌐 [MOBI.E — Legislação e Regulamentação](https://www.mobie.pt/mobilidade/legislacao-e-regulamentacao)
+
+### Associações e Repositórios de Legislação
+- 🚗 [UVE — Legislação Mobilidade Sustentável](https://www.uve.pt/page/legislacao/)
+- 🚗 [APVE — Novo RJME](https://apve.pt/2025/08/18/novo-regime-juridico-da-mobilidade-eletrica-rjme/)
+- 🏗️ [OERN — Decreto-Lei 93/2025](https://www.oern.pt/legislacao/decreto-lei-n-o-93-2025/)
 
 ### Análises Jurídicas
 - 📑 [VdA — Nova Regulamentação do Setor](https://www.vda.pt/pt/publicacoes/insights/nova-regulamentacao-do-setor-da-mobilidade-eletrica/28239/)
 - 📑 [Morais Leitão — Novo RJME](https://www.mlgts.pt/pt/conhecimento/publicacoes/Novo-Regime-Juridico-da-Mobilidade-Eletrica-RJME/26332/)
 - 📑 [Abreu Advogados — Liberalização do Modelo](https://abreuadvogados.com/conhecimento/publicacoes/novo-regime-juridico-da-mobilidade-eletrica-liberalizacao-do-modelo-reforco-da-transparencia-e-novos-prazos-de-adaptacao/)
-- 📑 [Cuatrecasas — Portarias da Mobilidade Elétrica](https://www.cuatrecasas.com/pt/portugal/publico-1/art/pacote-portarias-mobilidade-eletrica)
+- 📑 [Cuatrecasas — Regulamentação Mobilidade Elétrica](https://www.cuatrecasas.com/pt/portugal/energia-infraestrutura/art/regulamentacao-mobilidade-eletrica)
+- 📑 [Cuatrecasas — Guia Novo RJME](https://www.cuatrecasas.com/pt/portugal/energia-infraestrutura/art/guia-novo-regime-juridico-mobilidade-eletrica)
+- 📑 [PwC — Novo Regime Jurídico](https://www.pwc.pt/pt/servicos/legal/legal-flash/novo-regime-juridico-mobilidade-eletrica.html)
 - 📑 [IEP — Implicações para Inspeções](https://www.iep.pt/decreto-lei-n-o-93-2025-novo-regime-juridico-da-mobilidade-eletrica-e-implicacoes-para-as-inspecoes-de-carregadores-eletricos/)
 - 📑 [UVE — Melhorias e Desafios](https://www.uve.pt/page/blueauto-09-2025/)
+- 📰 [ECO — ERSE aprova nova regulamentação](https://eco.sapo.pt/2025/12/22/erse-aprova-nova-regulamentacao-da-mobilidade-eletrica/)
+- 📰 [O Instalador — ERSE aprova regulamentação](https://www.oinstalador.com/Artigos/618164-ERSE-aprova-a-nova-regulamentacao-do-setor-da-Mobilidade-Eletrica.html)
 
 ### Custos e Equipamento
 - 💰 [Free2move eSolutions — Contador MID](https://www.esolutions.free2move.com/eu/pt_pt/carregamento-de-carros-electricos-para-empresas/contador-mid/)
@@ -219,4 +271,4 @@ Se os carregadores atuais **não integram medição certificada MID**, será obr
 
 ---
 
-*Documento gerado em abril de 2026. Informação sujeita a atualizações regulamentares.*
+*Documento atualizado em maio de 2026. Informação sujeita a atualizações regulamentares.*
