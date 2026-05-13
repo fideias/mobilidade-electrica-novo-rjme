@@ -1,6 +1,6 @@
-# 🔌 Novo Regime Jurídico da Mobilidade Elétrica (RJME) — Análise para OPC
+# 🔌 Novo Regime Jurídico da Mobilidade Elétrica (RJME) — Análise para OPC e DPC
 
-> Análise das alterações introduzidas pelo **Decreto-Lei n.º 93/2025** e pelo **Regulamento n.º 7/2026 da ERSE**, com foco no impacto para **Operadores de Pontos de Carregamento (OPC)**.
+> Análise das alterações introduzidas pelo **Decreto-Lei n.º 93/2025** e pelo **Regulamento n.º 7/2026 da ERSE**, com foco no impacto para **Operadores de Pontos de Carregamento (OPC)** e **Detentores de Pontos de Carregamento (DPC)**.
 
 ---
 
@@ -14,6 +14,7 @@
 - [Custos Estimados](#custos-estimados)
 - [Isenções e Regime Transitório](#isenções-e-regime-transitório)
 - [Prazos-Chave](#prazos-chave)
+- [Barreiras para os DPC](#barreiras-para-os-dpc)
 - [Portarias Complementares (Março 2026)](#portarias-complementares-março-2026)
 - [Fontes Oficiais](#fontes-oficiais)
 
@@ -314,6 +315,73 @@ O **Parecer CC ELE EXT N.º 6/2025** do Conselho Consultivo da ERSE (Secção do
 - 💰 [Free2move eSolutions — Contador MID](https://www.esolutions.free2move.com/eu/pt_pt/carregamento-de-carros-electricos-para-empresas/contador-mid/)
 - 💰 [MOBI.E — Custo do Carregamento](https://www.mobie.pt/carregarveiculo/custodocarregamento)
 - 💰 [Luz e Gás — Simulador de Carregamento](https://luzegas.pt/mobilidade-eletrica/carregamento/custo)
+
+---
+
+## 🚧 Barreiras para os DPC
+
+Os **DPC (Detentores de Pontos de Carregamento)** — proprietários do ativo físico (condomínios, empresas, particulares) — enfrentam obstáculos concretos que travam a adesão ao novo modelo:
+
+### OPC vs. DPC — Diferença Fundamental
+
+| | OPC | DPC |
+|---|-----|-----|
+| **Papel** | Gestor/operador do serviço de carregamento | Proprietário do ativo físico (posto, local) |
+| **Responsabilidade** | Operação comercial, faturação, dados, conformidade | Manutenção, conservação, disponibilização do espaço |
+| **Relação** | Pode ser entidade distinta do DPC | Pode contratar OPC para explorar o ponto |
+
+### 1. 🏗️ Infraestrutura Elétrica Insuficiente
+- Edifícios antigos sem capacidade elétrica para carregadores
+- Necessidade de reforço de cablagem, quadros elétricos e balanceamento de carga
+- **Custo elevado a cargo exclusivo do DPC**, sem modelo de recuperação
+
+### 2. 📏 Exigência de Contadores MID e Pontos de Medição Internos (EMI 2)
+- Preço regulado pela ERSE (a cargo do DPC/OPC)
+- Prazo de 4 meses para instalação pelo ORD
+- **Autorização obrigatória do titular da instalação principal**
+- Requisitos metrológicos e técnicos exigentes (medição, interoperabilidade, comunicação)
+- 4ª configuração de ligação (ponto de medição interno) **ainda carece de regulamentação específica pela ERSE**
+
+### 3. 💰 Custos Sem Retorno Claro
+
+| Item | Custo |
+|------|-------|
+| Contador MID | 50 € – 500 € |
+| Instalação | 100 € – 300 € |
+| Comunicações (modem/SIM) | 20 € – 60 € / ano |
+| Inspeção quinquenal | Obrigatória (custo variável) |
+| Reforço elétrico (edifícios antigos) | 500 € – 5.000 €+ |
+
+> ⚠️ Para DPC privados e condomínios, **não existe modelo de negócio** que justifique o investimento — os custos são certos, o retorno incerto.
+
+### 4. 🏢 Conflitos em Condomínio
+- Comunicação prévia obrigatória ao condomínio (**30 dias de antecedência**)
+- Condomínio pode opor-se alegando risco de segurança ou propor solução coletiva (**prazo de 90 dias**)
+- Tensões entre condóminos por desconhecimento das regras
+- Obras em partes comuns exigem acordo ou demonstração de conformidade técnica
+
+### 5. 📋 Burocracia Multi-Entidades
+- Processo envolve DGEG, município, E-REDES, eventual OPC
+- Portarias publicadas entre janeiro e março de 2026 — falta de familiaridade dos intervenientes
+- Prazos e documentação exigentes
+
+### 6. ⚖️ Risco no Modelo de Faturação
+O Parecer CP 135 identifica **explicitamente** este problema:
+> A faturação da **totalidade da potência contratada à instalação principal** gera conflitos — o DPC suporta custos de potência mesmo que o carregamento ME represente uma fração mínima do consumo total.
+
+O CC recomendou que a ERSE acautelasse e prevenisse estes conflitos, mas a solução definitiva ainda não está implementada.
+
+### 7. 🔌 Regulamentação Ainda Incompleta
+- Pontos de medição internos (4ª configuração) requerem **desenvolvimento regulamentar adicional**
+- PSME sem obrigações operacionais definidas — **vazio normativo**
+- Modelo de pontos de entrega independentes (mais flexível para DPC) adiado para **projetos-piloto futuros**
+- Portaria sobre dados à EADME (n.º 31/2026/1) recente — processos ainda por estabilizar
+
+### Conclusão
+
+O DPC fica com os **custos, a burocracia e a responsabilidade**, mas sem um **modelo de negócio atrativo** nem regulamentação totalmente estabilizada. Para muitos DPC, a decisão racional é **esperar que o regime amadureça** em vez de investir agora com regras ainda em definição.
+
+A ERSE reconhece esta lacuna e o CC sugeriu que as soluções mais flexíveis (pontos independentes) possam ser avaliadas em projetos-piloto — mas isso ainda não está calendarizado.
 
 ---
 
